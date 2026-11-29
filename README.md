@@ -1,4 +1,8 @@
+<div align="center">
+  <img src="banner.png" width="100%" alt="Soukaina Nhaila - DevOps & Cloud Computing">
+</div>
 
+<br>
 <div align="center">
 
 # Soukaina Nhaila
