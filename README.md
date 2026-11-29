@@ -2,16 +2,6 @@
   <img src="banner.png" width="100%" alt="Soukaina Nhaila - DevOps & Cloud Computing">
 </div>
 
-<br>
-<div align="center">
-
-# Soukaina Nhaila
-
-**DevOps & Cloud Computing**
-
-Building, learning and exploring the world of technology.
-
-</div>
 
 ---
 
