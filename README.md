@@ -132,7 +132,7 @@ Android social networking application developed collaboratively with two classma
 
 <br/>
 
-<a href="https://github.com/soukina-nhaila/SocialApp](https://github.com/MohamedElAmineHoumada/SocialApp">SocialApp</a>
+<a href="https://github.com/MohamedElAmineHoumada/SocialApp">SocialApp</a>
 
 </td>
 <td width="50%" valign="top">
