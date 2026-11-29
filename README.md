@@ -48,9 +48,53 @@ Master's student in DevOps & Cloud Computing, interested in cloud infrastructure
 
 ---
 
-## Projects
 
-Projects are being reviewed and organized to showcase practical experience in development, DevOps and technology.
+## Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Annuaire des Enseignants
+
+A teacher directory project developed as part of a DevOps module.
+
+[View Repository](https://github.com/soukina-nhaila/annuaire-enseignants)
+
+</td>
+<td width="50%" valign="top">
+
+### UniLink
+
+A student-oriented web application developed using modern web technologies.
+
+[View Repository](https://github.com/soukina-nhaila/unilink)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### Système de Facturation
+
+A Java/JEE academic project focused on developing a billing system.
+
+[View Repository](https://github.com/soukina-nhaila/systeme-facturation)
+
+</td>
+<td width="50%" valign="top">
+
+### Sila
+
+A mini-project combining e-commerce and fast-food delivery application concepts.
+
+[View Repository](https://github.com/soukina-nhaila/Sila)
+
+</td>
+</tr>
+</table>
+
 
 ---
 
@@ -62,6 +106,14 @@ Projects are being reviewed and organized to showcase practical experience in de
 - Cloud Infrastructure
 - DevOps Practices
 
+
+---
+
+## Connect
+
+[![GitHub](https://img.shields.io/badge/GitHub-BA9AE5?style=flat-square&logo=github&logoColor=white)](https://github.com/soukina-nhaila)
+
+Open to internships, collaborative projects and learning opportunities.
 
 ---
 
