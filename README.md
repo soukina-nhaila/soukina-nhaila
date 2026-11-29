@@ -208,7 +208,7 @@ Open to internships, collaborative projects and learning opportunities.
 </td>
 <td width="30%" align="center" valign="middle">
 
-<i>Learning through building. 💜</i>
+<i>Learning through building. </i>
 
 </td>
 </tr>
