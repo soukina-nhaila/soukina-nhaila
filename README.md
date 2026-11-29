@@ -14,10 +14,10 @@
 ## About Me
 
 - 🎓 Master's student in **DevOps & Cloud Computing**
-- 💻 Interested in DevOps, Cloud Computing and Software Development
-- 🌱 Currently exploring automation, containerization and CI/CD
-- 🔍 Always curious about learning new technologies and building projects
-- 🎯 Working towards becoming a skilled DevOps & Cloud Engineer
+-  Interested in DevOps, Cloud Computing and Software Development
+-  Currently exploring automation, containerization and CI/CD
+-  Always curious about learning new technologies and building projects
+-  Working towards becoming a skilled DevOps & Cloud Engineer
 
 ---
 
