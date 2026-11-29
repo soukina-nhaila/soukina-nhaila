@@ -16,29 +16,35 @@ Master's student in DevOps & Cloud Computing, interested in cloud infrastructure
 
 ---
 
-## Technologies & Tools
+## Tech Stack
 
-### Programming & Development
+### Development
 
-![Python](https://img.shields.io/badge/Python-9B72D8?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-9B72D8?style=flat-square&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-9B72D8?style=flat-square&logo=kotlin&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-9B72D8?style=flat-square&logo=javascript&logoColor=white)
-![React](https://img.shields.io/badge/React-9B72D8?style=flat-square&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-9B72D8?style=flat-square&logo=next.js&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/Python-BA9AE5?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java-BA9AE5?style=flat-square&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Kotlin-BA9AE5?style=flat-square&logo=kotlin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-BA9AE5?style=flat-square&logo=javascript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React-BA9AE5?style=flat-square&logo=react&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Next.js-BA9AE5?style=flat-square&logo=next.js&logoColor=white"/>
+</p>
 
-### DevOps & Tools
+### DevOps & Systems
 
-![Git](https://img.shields.io/badge/Git-9B72D8?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-9B72D8?style=flat-square&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-9B72D8?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-9B72D8?style=flat-square&logo=linux&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/Git-BA9AE5?style=flat-square&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-BA9AE5?style=flat-square&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-BA9AE5?style=flat-square&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Linux-BA9AE5?style=flat-square&logo=linux&logoColor=white"/>
+</p>
 
 ### Databases
 
-![MongoDB](https://img.shields.io/badge/MongoDB-9B72D8?style=flat-square&logo=mongodb&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-9B72D8?style=flat-square&logo=oracle&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-9B72D8?style=flat-square&logo=firebase&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/MongoDB-BA9AE5?style=flat-square&logo=mongodb&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Oracle-BA9AE5?style=flat-square&logo=oracle&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Firebase-BA9AE5?style=flat-square&logo=firebase&logoColor=white"/>
+</p>
 
 ---
 
@@ -50,11 +56,12 @@ Projects are being reviewed and organized to showcase practical experience in de
 
 ## Currently Exploring
 
-- Docker and containerization
-- CI/CD automation
-- Linux administration
-- Cloud infrastructure
-- DevOps workflows
+- Docker & Containerization
+- CI/CD Automation
+- Linux Administration
+- Cloud Infrastructure
+- DevOps Practices
+
 
 ---
 
