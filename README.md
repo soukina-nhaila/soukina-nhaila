@@ -110,7 +110,7 @@ Student social networking web application with authentication and interactive fe
 <img src="https://img.shields.io/badge/Next.js-BA9AE5?style=flat-square"/>
 <img src="https://img.shields.io/badge/MongoDB-BA9AE5?style=flat-square"/>
 
-<br/><br/>
+<br/>
 
 <a href="https://github.com/soukina-nhaila/unilink">unilink</a>
 
@@ -130,9 +130,9 @@ Android social networking application developed collaboratively with two classma
 <img src="https://img.shields.io/badge/Android-BA9AE5?style=flat-square"/>
 <img src="https://img.shields.io/badge/Firebase-BA9AE5?style=flat-square"/>
 
-<br/><br/>
+<br/>
 
-<a href="https://github.com/soukina-nhaila/SocialApp">SocialApp</a>
+<a href="https://github.com/soukina-nhaila/SocialApp](https://github.com/MohamedElAmineHoumada/SocialApp">SocialApp</a>
 
 </td>
 <td width="50%" valign="top">
@@ -146,7 +146,7 @@ E-commerce and fast-food delivery application developed as part of a DevSecOps w
 <img src="https://img.shields.io/badge/DevSecOps-BA9AE5?style=flat-square"/>
 <img src="https://img.shields.io/badge/Web-BA9AE5?style=flat-square"/>
 
-<br/><br/>
+<br/>
 
 <a href="https://github.com/soukina-nhaila/Sila">sila</a>
 
@@ -165,7 +165,7 @@ Billing management system developed as part of an academic project.
 <img src="https://img.shields.io/badge/Java-BA9AE5?style=flat-square"/>
 <img src="https://img.shields.io/badge/JEE-BA9AE5?style=flat-square"/>
 
-<br/><br/>
+<br/>
 
 <a href="https://github.com/soukina-nhaila/systeme-facturation">systeme-facturation</a>
 
@@ -181,7 +181,7 @@ Mini project focused on Docker security using Trivy.
 <img src="https://img.shields.io/badge/Docker-BA9AE5?style=flat-square"/>
 <img src="https://img.shields.io/badge/Security-BA9AE5?style=flat-square"/>
 
-<br/><br/>
+<br/>
 
 <a href="https://github.com/soukina-nhaila/FocusBoard">FocusBoard</a>
 
